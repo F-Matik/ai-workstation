@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from aiws.context_builder import (
+from ai_workstation.context_builder import (
     build_context,
     context_is_current,
     discover_context_files,

@@ -21,10 +21,10 @@ dev = [
 ]
 
 [project.scripts]
-aiws = "aiws.cli:main"
+aiws = "ai_workstation.cli:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["aiws"]
+packages = ["ai_workstation"]
 
 [tool.pytest.ini_options]
 addopts = "-ra"
