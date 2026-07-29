@@ -3,7 +3,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from aiws.context_builder import build_context, context_is_current, write_context
+from ai_workstation.context_builder import build_context, context_is_current, write_context
 
 
 def create_parser() -> argparse.ArgumentParser:
